@@ -1,0 +1,24 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: car_sharing_mvp_app
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    name: car-share
+    url: jdbc:postgresql://localhost:5432/car_share
+    username: postgres
+    password: ${POSTGRES_PASSWORD}
+  jpa:
+    show-sql: true
+    properties:
+      hibernate.format_sql: true
+      hibernate.type: true
+      hibernate.use_sql_comments: true
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    enabled: true
